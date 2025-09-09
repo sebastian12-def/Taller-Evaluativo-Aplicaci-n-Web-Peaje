@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Peaje Popayán - El Tambo</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <!-- Imagen del peaje -->
+  <header>
+    <img src="imagenes/peaje.jpg" alt="Peaje" class="banner">
+  </header>
+
+  <!-- Sección de vehículos -->
+  <section class="vehiculos">
+    <div class="vehiculo">
+      <img id="auto" src="imagenes/automovil.png" alt="Automóvil">
+      <p>$5000</p>
+    </div>
+    <div class="vehiculo">
+      <img id="bus" src="imagenes/bus.png" alt="Bus">
+      <p>$10000</p>
+    </div>
+    <div class="vehiculo">
+      <img id="camion" src="imagenes/camion.png" alt="Camión">
+      <p>$15000</p>
+    </div>
+  </section>
+
+  <!-- Panel de estadísticas -->
+  <section class="panel">
+    <h2>PEAJE POPAYÁN - EL TAMBO</h2>
+    <label>Automóviles: <input id="txtAutos" readonly></label><br>
+    <label>Buses: <input id="txtBuses" readonly></label><br>
+    <label>Camiones: <input id="txtCamiones" readonly></label><br>
+    <label>Total Recaudado: <input id="txtTotal" readonly></label><br>
+
+    <div class="botones">
+      <button id="abrir">Abrir Peaje</button>
+      <button id="cerrar" disabled>Cerrar Peaje</button>
+    </div>
+  </section>
+
+ 
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
